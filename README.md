@@ -29,6 +29,8 @@ Yes. [n8n AI astrology chatbot: multi-agent readings with one RoxyAPI key](https
 
 [![The n8n AI astrology chatbot video walkthrough](https://img.youtube.com/vi/QYLg9g_YrzE/maxresdefault.jpg)](https://youtu.be/QYLg9g_YrzE)
 
+MIT licensed. Runs on a RoxyAPI key: a free 14-day trial key on request at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial), or any plan from $39 a month for every domain.
+
 ## What does this n8n workflow do?
 
 It runs a full AI astrology reading service inside n8n:
